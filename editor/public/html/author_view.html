@@ -1,0 +1,23 @@
+<div class="edwin75206-preview__header">
+  <div class="edwin75206-preview__title">Preview — {{ brand }}</div>
+
+  <div class="edwin75206-preview__meta">
+    <span class="edwin75206-preview__count" data-edwin75206-count></span>
+    <span class="edwin75206-preview__updated" data-edwin75206-updated>Vista previa</span>
+
+    {% if has_content %}
+      <button type="button" class="btn btn-default btn-small edwin75206-preview__toggle" data-edwin75206-toggle>
+        Ver más
+      </button>
+    {% endif %}
+  </div>
+</div>
+
+<!-- ✅ ESTE ES EL CUERPO QUE author_preview.js esperaba; antes faltaba -->
+<div class="edwin75206-preview__body" data-edwin75206-preview-body>
+  {% if has_content %}
+    {{ content|safe }}
+  {% else %}
+    <div class="edwin75206-empty">Sin contenido aún. Da clic en “Edit” para escribir.</div>
+  {% endif %}
+</div>

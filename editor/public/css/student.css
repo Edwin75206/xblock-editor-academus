@@ -1,0 +1,9 @@
+.edwin75206-student {
+  line-height: 1.6;
+}
+
+/* Evita que imágenes se salgan del contenedor */
+.edwin75206-student img {
+  max-width: 100%;
+  height: auto;
+}

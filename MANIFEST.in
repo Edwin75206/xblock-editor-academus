@@ -1,0 +1,9 @@
+include CHANGELOG.rst
+include LICENSE.txt
+include README.rst
+include requirements/base.in
+include requirements/constraints.txt
+recursive-include editor/public *
+recursive-include editor/static *
+recursive-include editor/templates *
+recursive-include editor *.html *.png *.gif *.js *.css *.jpg *.jpeg *.svg

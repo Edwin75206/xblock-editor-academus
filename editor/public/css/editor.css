@@ -1,0 +1,49 @@
+.academus-editor-wrap {
+  width: 100%;
+}
+
+.academus-editor-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.academus-editor-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.academus-badge {
+  display: inline-block;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #0f172a;
+  color: #fff;
+}
+
+.academus-save-status {
+  font-size: 12px;
+  opacity: .85;
+}
+
+.academus-editor-textarea {
+  width: 100%;
+  min-height: 520px;
+}
+
+.academus-editor-hint {
+  margin-top: 8px;
+  font-size: 12px;
+  opacity: .85;
+}
+
+.academus-editor-student {
+  max-width: 100%;
+  line-height: 1.6;
+  font-size: 16px;
+}

@@ -1,0 +1,34 @@
+<div class="edwin75206-editor">
+
+  <!-- TOP BAR: Estatus + Autosave + Botones -->
+  <div class="edwin75206-editor__top" style="display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:12px;">
+    
+    <!-- Estatus (izquierda) -->
+    <div class="edwin75206-editor__status" style="display:flex; align-items:center; gap:8px;">
+      <strong>Estatus:</strong> <span id="academus-save-status">Listo</span>
+    </div>
+
+    <!-- Acciones (derecha) -->
+    <div class="edwin75206-editor__actions" style="display:flex; gap:12px; justify-content:flex-end; align-items:center;">
+      <label style="display:flex; gap:8px; align-items:center; font-size:14px; margin:0;">
+        <input type="checkbox" id="xblock-autosave-toggle" />
+        Autosave
+      </label>
+
+      <button type="button" class="btn btn-default" id="xblock-cancel-btn">
+        Cancelar
+      </button>
+
+      <button type="button" class="btn btn-primary" id="xblock-save-btn">
+        Guardar
+      </button>
+    </div>
+
+  </div>
+
+  <!-- TinyMCE se monta sobre este textarea -->
+  <textarea id="editor-xblock-textarea" style="width:100%; min-height: 420px;">
+{{ initial_content|safe }}
+  </textarea>
+
+</div>

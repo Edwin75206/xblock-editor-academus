@@ -1,0 +1,76 @@
+.edwin75206-preview {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 12px;
+  background: #fff;
+}
+
+.edwin75206-preview__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.edwin75206-preview__title {
+  font-weight: 600;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.edwin75206-preview__body {
+  max-height: 280px;
+  overflow: auto;
+}
+
+/* Si usas el botón "Ver más" del JS opcional */
+.edwin75206-preview__body.is-expanded {
+  max-height: none;
+}
+
+.edwin75206-empty {
+  padding: 10px;
+  background: #f9fafb;
+  border: 1px dashed #d1d5db;
+  border-radius: 10px;
+  color: #6b7280;
+}
+.edwin75206-preview__header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.edwin75206-preview__title{
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #111827;
+  opacity: 0.9;
+}
+
+.edwin75206-preview__meta{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.edwin75206-preview__count,
+.edwin75206-preview__updated{
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.edwin75206-preview__toggle{
+  margin-left: 6px;
+}
+
+/* opcional: si no hay texto en count, no ocupa espacio */
+.edwin75206-preview__count:empty{
+  display: none;
+}

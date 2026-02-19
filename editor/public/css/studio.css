@@ -1,0 +1,32 @@
+.edwin75206-editor {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 0;
+}
+
+.edwin75206-editor__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.edwin75206-editor__title {
+  font-weight: 600;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.edwin75206-editor__status {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+/* El textarea se reemplaza por TinyMCE, esto ayuda a dar altura base */
+#editor-xblock-textarea {
+  width: 100%;
+  min-height: 75vh;
+  box-sizing: border-box;
+}
+
